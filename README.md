@@ -1,0 +1,2 @@
+# Sequential-sharing-of-Bell-nonlocality-in-continuous-variable-systems-codes
+Self-contained Jupyter notebook reproducing all numerical results, tables and figures of "Sequential sharing of Bell nonlocality in continuous-variable systems" (S. Chakrabarty, A. S. Majumdar): pseudospin correlations, unsharp and projective sequential CHSH protocols, heralded truncation, finite visibility and photon loss.
